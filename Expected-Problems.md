@@ -9,4 +9,8 @@
 **Asterisk install step - termcap support not found (on modern systems, this typically means the ncurses development package is missing)**
 **Solution :** 
    * sudo apt-get install libncurses5-dev libncursesw5-dev
+### # **Problem 3:** 
+**Asterisk install step - uuid support not found (this typically means the uuid development package is missing)**
+**Solution :** 
+   *  sudo apt-get install uuid-dev 
 
