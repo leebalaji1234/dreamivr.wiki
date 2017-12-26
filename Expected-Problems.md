@@ -24,3 +24,5 @@
 **Solution :** 
    *  sudo apt-get install libxml2-dev
 
+
+E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
