@@ -20,11 +20,14 @@
    *  sudo apt-get install libjansson-dev 
 
 ### # **Problem 5:** 
-**sudo apt-get install libxml2-dev install step **
+**sudo apt-get install libxml2-dev install step**
+
 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+
 **Solution :** 
    *   sudo apt-get update --fix-missing
-### # **Problem 6:** 
+### # **Problem 6:**
+ 
 **configure: error: *** Asterisk now uses SQLite3 for the internal Asterisk database. ** 
 **Solution :** 
    *   sudo apt-get install libsqlite3-dev
