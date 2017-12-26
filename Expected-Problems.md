@@ -14,3 +14,8 @@
 **Solution :** 
    *  sudo apt-get install uuid-dev 
 
+### # **Problem 4:** 
+**JSON support not found (this typically means the libjansson development package is missing)**
+**Solution :** 
+   *  sudo apt-get install libjansson-dev 
+
