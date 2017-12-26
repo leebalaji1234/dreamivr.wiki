@@ -28,7 +28,8 @@ E: Unable to fetch some archives, maybe run apt-get update or try with --fix-mis
    *   sudo apt-get update --fix-missing
 ### # **Problem 6:**
  
-**configure: error: *** Asterisk now uses SQLite3 for the internal Asterisk database. ** 
+**configure: error: *** Asterisk now uses SQLite3 for the internal Asterisk database. **
+ 
 **Solution :** 
    *   sudo apt-get install libsqlite3-dev
 
