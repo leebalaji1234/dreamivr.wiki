@@ -19,3 +19,8 @@
 **Solution :** 
    *  sudo apt-get install libjansson-dev 
 
+### # **Problem 4:** 
+**libxml2 install ubuntu**
+**Solution :** 
+   *  sudo apt-get install libxml2-dev
+
