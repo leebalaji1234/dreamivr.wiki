@@ -1,6 +1,10 @@
 ### # **Problem 1:** 
-**Solution :** 
 **SSH Connection Failure - public key permission denied**
+
+**Solution :** 
  
     * sudo raspi-config -> under ssh -> enable -> ok -> finish
     * sudo nano /etc/ssh/sshd_config -> PasswordAuthentication yes -> save
+### # **Problem 2:** 
+**Asterisk install step - termcap support not found (on modern systems, this typically means the ncurses development package is missing)**
+
