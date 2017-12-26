@@ -6,11 +6,11 @@
     * sudo raspi-config -> under ssh -> enable -> ok -> finish
     * sudo nano /etc/ssh/sshd_config -> PasswordAuthentication yes -> save
 ### # **Problem 2:** 
-**Asterisk install step - termcap support not found (on modern systems, this typically means the ncurses development package is missing)**
+**Asterisk install step configure - termcap support not found (on modern systems, this typically means the ncurses development package is missing)**
 **Solution :** 
    * sudo apt-get install libncurses5-dev libncursesw5-dev
 ### # **Problem 3:** 
-**Asterisk install step - uuid support not found (this typically means the uuid development package is missing)**
+**Asterisk install step configure - uuid support not found (this typically means the uuid development package is missing)**
 **Solution :** 
    *  sudo apt-get install uuid-dev 
 
@@ -20,7 +20,7 @@
    *  sudo apt-get install libjansson-dev 
 
 ### # **Problem 4:** 
-**libxml2 install ubuntu**
+**Asterisk install step configure - libxml2 install ubuntu**
 **Solution :** 
    *  sudo apt-get install libxml2-dev
 
