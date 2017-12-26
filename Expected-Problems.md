@@ -19,10 +19,11 @@
 **Solution :** 
    *  sudo apt-get install libjansson-dev 
 
-### # **Problem 4:** 
-**Asterisk install step configure - libxml2 install ubuntu**
-**Solution :** 
-   *  sudo apt-get install libxml2-dev
-
-
+### # **Problem 5:** 
+**libxml2-dev install step **
 E: Unable to fetch some archives, maybe run apt-get update or try with --fix-missing?
+**Solution :** 
+   *   sudo apt-get update --fix-missing
+
+
+
