@@ -1,4 +1,4 @@
-
+*apt-get install build-essential wget libssl-dev libncurses5-dev libnewt-dev libxml2-dev linux-headers-$(uname -r) libsqlite3-dev uuid-dev git subversion
 *sudo su - root
 *cd /usr/src/
 *wget https://downloads.asterisk.org/pub/telephony/asterisk/asterisk-14-current.tar.gz
