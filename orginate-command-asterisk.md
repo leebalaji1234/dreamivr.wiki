@@ -1,0 +1,1 @@
+channel originate MOBILE/galaxy/8939180901 extension s@from-galaxy
