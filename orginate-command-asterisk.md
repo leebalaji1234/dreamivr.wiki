@@ -1,1 +1,3 @@
 channel originate MOBILE/galaxy/8939180901 extension s@from-galaxy
+
+originate SIP/Trunk_Name/2345678901 application playback hello-world
