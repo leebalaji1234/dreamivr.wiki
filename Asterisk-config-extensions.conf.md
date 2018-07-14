@@ -1,0 +1,1 @@
+dailplan reload on asterisk cli
