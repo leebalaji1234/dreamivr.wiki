@@ -13,3 +13,5 @@ originate MOBILE/gionee/9791718441@out extension 99@out
 dial 14075551234@internal
 
 [https://jonathanmanning.com/2010/06/16/how-to-originate-call-from-asterisk-cli/](https://jonathanmanning.com/2010/06/16/how-to-originate-call-from-asterisk-cli/)
+
+chanspy
