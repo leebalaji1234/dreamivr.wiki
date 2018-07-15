@@ -15,3 +15,4 @@ originate Mobile/headset extension NNNNN@context
 [https://jonathanmanning.com/2010/06/16/how-to-originate-call-from-asterisk-cli/](https://jonathanmanning.com/2010/06/16/how-to-originate-call-from-asterisk-cli/)
 
 chanspy
+group variable should use first free phone will dial
