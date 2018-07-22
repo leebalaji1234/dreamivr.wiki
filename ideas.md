@@ -8,6 +8,7 @@ g711 - codec
 
 bluetoothctl 
 
+trixbox,pbxinaflash,elastix
 
 
 
