@@ -7,3 +7,43 @@ respoke.io - xcally.com
 g711 - codec
 
 bluetoothctl 
+
+
+
+
+    Visual Dialplan Professional
+    $19999
+    Buy Now!
+    One time fee, no recurring fees
+    Unlimited dial plans
+    Visual dial plan building engine
+    ASR/TTS support
+    (LumenVox, Cepstral etc.)
+    Integration Server support
+    Supports Plain Asterisk, Elastix PBX,
+    AsteriskNOW, PBX In A Flash, trixbox etc.
+    Licensed for 2 servers
+    (Elastix, AsteriskNOW etc.)
+    Install on 2 desktops/laptops
+    Ability to add more servers and
+    more desktop/laptop installations
+
+
+    Visual Dialplan Professional+
+    $39999
+    Buy Now!
+    One time fee, no recurring fees
+    Unlimited dial plans
+    Visual dial plan building engine
+    ASR/TTS support
+    (LumenVox, Cepstral etc.)
+    Integration Server support
+    Supports Plain Asterisk, Elastix PBX,
+    AsteriskNOW, PBX In A Flash, trixbox etc.
+    Licensed for 2 servers
+    (Elastix, AsteriskNOW etc.)
+    Install on 2 desktops/laptops
+    Ability to add more servers and
+    more desktop/laptop installations
+    5 Integration Server database module licenses
+
