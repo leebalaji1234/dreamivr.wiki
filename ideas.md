@@ -1,6 +1,8 @@
 [https://github.com/navaismo/DM-AsteriskGUI](https://github.com/navaismo/DM-AsteriskGUI)
 http://usman.it/themes/charisma/gallery.html
 
+Speech Recognition => https://zaf.github.io/asterisk-speech-recog/
+
 I will do for your business in  ivr - but i need commission
 
 remind company - remind learning
