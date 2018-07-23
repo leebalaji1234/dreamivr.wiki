@@ -3,6 +3,8 @@ http://usman.it/themes/charisma/gallery.html
 
 Speech Recognition => https://zaf.github.io/asterisk-speech-recog/
 
+Records option in asterisk => https://www.voip-info.org/asterisk-cmd-record/
+
 I will do for your business in  ivr - but i need commission
 
 remind company - remind learning
