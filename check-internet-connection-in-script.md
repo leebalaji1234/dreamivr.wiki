@@ -13,4 +13,5 @@ function is_connected()
     return $is_conn;
 
 }
+<?php print_r($_SERVER);?>
  
