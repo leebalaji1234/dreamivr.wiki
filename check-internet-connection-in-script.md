@@ -1,6 +1,5 @@
 
-
-<?php
+ 
 function is_connected()
 {
     $connected = @fsockopen("www.example.com", 80); 
@@ -14,5 +13,4 @@ function is_connected()
     return $is_conn;
 
 }
-?>
-
+ 
