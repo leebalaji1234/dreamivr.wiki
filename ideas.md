@@ -5,6 +5,12 @@ Speech Recognition => https://zaf.github.io/asterisk-speech-recog/
 
 Records option in asterisk => https://www.voip-info.org/asterisk-cmd-record/
 
+flowchart in jquery  => http://sebastien.drouyer.com/jquery.flowchart-demo/,https://www.npmjs.com/package/jquery.flowchart
+
+screenshot in jquery => https://demo.xpertdeveloper.com/html5-screenshot/
+
+https://webstatsdomain.org/d/www.visualasterisk.com =>annlayze and website reports
+
 I will do for your business in  ivr - but i need commission
 
 remind company - remind learning
