@@ -5,4 +5,6 @@ username: root
 passwd : newadmin
 
 execute permission asterisk files for this user
- asterisk -U pi
+ `sudo asterisk -U pi`
+
+`sudo asterisk -U pi -G root`
